@@ -1,0 +1,19 @@
+{
+  "name": "lab6",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@hapi/hapi": "^21.4.9",
+    "@hapi/inert": "^7.1.1",
+    "dotenv": "^17.4.2",
+    "nodemailer": "^8.0.10"
+  }
+}
